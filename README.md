@@ -344,7 +344,7 @@ footer {
 
 <a
     class="btn"
-    href="https://wa.me/234YOURNUMBER"
+    href="https://wa.me/2349063240574"
     target="_blank"
 >
     Contact Me on WhatsApp
