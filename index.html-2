@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan's Website</title><style>
+    body {
+        background: #101820;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .card {
+        background: #1c2935;
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    h1 {
+        color: #00d9a5;
+    }
+
+    button {
+        background: #00d9a5;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+</style>
+
+</head><body><div class="card">
+    <h1>Welcome!</h1>
+
+    <h2>Hassan Muhammad Baba</h2>
+
+    <p>Computer Science Student</p>
+
+    <p>Welcome to my first personal website.</p>
+
+    <button onclick="alert('Thank you for visiting!')">
+        Click Me
+    </button>
+</div>
+
+</body>
+</html>
