@@ -13,7 +13,7 @@
 }
 
 body {
-    background: #da299a;
+    background: #16000e;
     color: white;
     font-family: Arial, sans-serif;
     line-height: 1.7;
