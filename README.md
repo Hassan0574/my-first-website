@@ -13,7 +13,7 @@
 }
 
 body {
-    background: #080d18;
+    background: #da299a;
     color: white;
     font-family: Arial, sans-serif;
     line-height: 1.7;
@@ -340,11 +340,11 @@ footer {
     Feel free to connect with me.
 </p>
 
-<!-- 09063240574-->
+<!-- Replace with your WhatsApp number -->
 
 <a
     class="btn"
-    href="https://wa.me/2349063240574"
+    href="https://wa.me/234YOURNUMBER"
     target="_blank"
 >
     Contact Me on WhatsApp
